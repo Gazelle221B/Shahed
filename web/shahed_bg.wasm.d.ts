@@ -1,0 +1,30 @@
+/* tslint:disable */
+/* eslint-disable */
+export const memory: WebAssembly.Memory;
+export const main: (a: number, b: number) => number;
+export const wasm_bindgen__closure__destroy__hd0404a6a6c4c1577: (a: number, b: number) => void;
+export const wasm_bindgen__closure__destroy__h09649c0d87e03e71: (a: number, b: number) => void;
+export const wasm_bindgen__closure__destroy__hfccd4f50dcc9e9f2: (a: number, b: number) => void;
+export const wasm_bindgen__closure__destroy__h06636887609dc06d: (a: number, b: number) => void;
+export const wasm_bindgen__convert__closures_____invoke__heb286b39a884ca31: (a: number, b: number, c: any) => [number, number];
+export const wasm_bindgen__convert__closures_____invoke__h844b04cdda412e96: (a: number, b: number, c: any, d: any) => void;
+export const wasm_bindgen__convert__closures_____invoke__h127b56cbf5300555: (a: number, b: number, c: any) => void;
+export const wasm_bindgen__convert__closures_____invoke__h127b56cbf5300555_3: (a: number, b: number, c: any) => void;
+export const wasm_bindgen__convert__closures_____invoke__h127b56cbf5300555_4: (a: number, b: number, c: any) => void;
+export const wasm_bindgen__convert__closures_____invoke__h127b56cbf5300555_5: (a: number, b: number, c: any) => void;
+export const wasm_bindgen__convert__closures_____invoke__h127b56cbf5300555_6: (a: number, b: number, c: any) => void;
+export const wasm_bindgen__convert__closures_____invoke__h127b56cbf5300555_7: (a: number, b: number, c: any) => void;
+export const wasm_bindgen__convert__closures_____invoke__h127b56cbf5300555_8: (a: number, b: number, c: any) => void;
+export const wasm_bindgen__convert__closures_____invoke__h127b56cbf5300555_9: (a: number, b: number, c: any) => void;
+export const wasm_bindgen__convert__closures_____invoke__h8336f96bfbba3af8: (a: number, b: number, c: number) => void;
+export const wasm_bindgen__convert__closures_____invoke__h34d9a88e40d9971b: (a: number, b: number, c: any) => void;
+export const wasm_bindgen__convert__closures_____invoke__h29485da3309c7af3: (a: number, b: number) => void;
+export const wasm_bindgen__convert__closures_____invoke__h997c5a90284b195d: (a: number, b: number) => void;
+export const __wbindgen_malloc: (a: number, b: number) => number;
+export const __wbindgen_realloc: (a: number, b: number, c: number, d: number) => number;
+export const __externref_table_alloc: () => number;
+export const __wbindgen_externrefs: WebAssembly.Table;
+export const __wbindgen_exn_store: (a: number) => void;
+export const __wbindgen_free: (a: number, b: number, c: number) => void;
+export const __externref_table_dealloc: (a: number) => void;
+export const __wbindgen_start: () => void;

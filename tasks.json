@@ -1,0 +1,139 @@
+{
+  "feature": "blocker-check",
+  "spec_dir": "specs/blocker-check",
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "title": "Bevy アプリケーションの基盤作成",
+      "status": "in_progress",
+      "description": "Bevy アプリケーションの初期化と基本構成を設定する",
+      "requirements": [],
+      "dependencies": [],
+      "acceptance": [],
+      "retry_count": 0,
+      "max_retries": 3,
+      "last_error": null,
+      "completed_at": null
+    },
+    {
+      "id": "TASK-002",
+      "title": "CustomMaterial 構造体の定義",
+      "status": "in_progress",
+      "description": "カスタム Material のデータ構造を定義する",
+      "requirements": [],
+      "dependencies": [
+        "TASK-001"
+      ],
+      "acceptance": [],
+      "retry_count": 0,
+      "max_retries": 3,
+      "last_error": null,
+      "completed_at": null
+    },
+    {
+      "id": "TASK-003",
+      "title": "Material Trait の実装",
+      "status": "in_progress",
+      "description": "CustomMaterial に Material trait を実装する",
+      "requirements": [],
+      "dependencies": [
+        "TASK-002"
+      ],
+      "acceptance": [],
+      "retry_count": 0,
+      "max_retries": 3,
+      "last_error": null,
+      "completed_at": null
+    },
+    {
+      "id": "TASK-004",
+      "title": "Vertex Shader の実装",
+      "status": "in_progress",
+      "description": "頂点シェーダーを WGSL で実装する",
+      "requirements": [],
+      "dependencies": [
+        "TASK-001"
+      ],
+      "acceptance": [],
+      "retry_count": 0,
+      "max_retries": 3,
+      "last_error": null,
+      "completed_at": null
+    },
+    {
+      "id": "TASK-005",
+      "title": "Fragment Shader の実装",
+      "status": "in_progress",
+      "description": "フラグメントシェーダーを WGSL で実装する",
+      "requirements": [],
+      "dependencies": [
+        "TASK-004"
+      ],
+      "acceptance": [],
+      "retry_count": 0,
+      "max_retries": 3,
+      "last_error": null,
+      "completed_at": null
+    },
+    {
+      "id": "TASK-006",
+      "title": "WASM ビルド設定",
+      "status": "in_progress",
+      "description": "Bevy アプリケーションを WASM ターゲットでビルド",
+      "requirements": [],
+      "dependencies": [
+        "TASK-003"
+      ],
+      "acceptance": [],
+      "retry_count": 0,
+      "max_retries": 3,
+      "last_error": null,
+      "completed_at": null
+    },
+    {
+      "id": "TASK-007",
+      "title": "wasm-bindgen 出力の生成",
+      "status": "in_progress",
+      "description": "wasm-bindgen を使用して Web 出力を生成",
+      "requirements": [],
+      "dependencies": [
+        "TASK-006"
+      ],
+      "acceptance": [],
+      "retry_count": 0,
+      "max_retries": 3,
+      "last_error": null,
+      "completed_at": null
+    },
+    {
+      "id": "TASK-008",
+      "title": "HTML アプリケーションの作成",
+      "status": "in_progress",
+      "description": "生成された WASM を読み込む HTML アプリケーションを作成",
+      "requirements": [],
+      "dependencies": [
+        "TASK-007"
+      ],
+      "acceptance": [],
+      "retry_count": 0,
+      "max_retries": 3,
+      "last_error": null,
+      "completed_at": null
+    },
+    {
+      "id": "TASK-009",
+      "title": "エラーハンドリングの実装",
+      "status": "in_progress",
+      "description": "異常系のエラーハンドリングを実装",
+      "requirements": [],
+      "dependencies": [
+        "TASK-008"
+      ],
+      "acceptance": [],
+      "retry_count": 0,
+      "max_retries": 3,
+      "last_error": null,
+      "completed_at": null
+    }
+  ]
+}

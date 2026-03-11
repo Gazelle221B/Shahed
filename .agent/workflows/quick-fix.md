@@ -1,0 +1,1 @@
+/Users/nabarikairyou/.gemini/antigravity/global_workflows/quick-fix.md

@@ -1,0 +1,7 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "H2lpL-sFSc7sWZ4-gRhtL81-D0o44WbbrSvHEIjfQzk",
+    "ANTHROPIC_BASE_URL": "http://localhost:4000",
+    "ANTHROPIC_MODEL": "qwen-coder-primary"
+  }
+}

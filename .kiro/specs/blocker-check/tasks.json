@@ -1,0 +1,97 @@
+{
+  "spec_version": "1.0",
+  "spec_name": "blocker-check",
+  "project_root": ".",
+  "tasks": [
+    {
+      "task_id": "TASK-001",
+      "title": "Bevy アプリケーションの基盤作成",
+      "description": "Bevy アプリケーションの初期化と基本構成を設定する",
+      "status": "done",
+      "depends_on": [],
+      "estimated_complexity": 1,
+      "completed_at": "2026-03-11T05:12:50Z"
+    },
+    {
+      "task_id": "TASK-002",
+      "title": "CustomMaterial 構造体の定義",
+      "description": "カスタム Material のデータ構造を定義する",
+      "status": "done",
+      "depends_on": ["TASK-001"],
+      "estimated_complexity": 2,
+      "completed_at": "2026-03-11T14:28:00Z"
+    },
+    {
+      "task_id": "TASK-003",
+      "title": "Material Trait の実装",
+      "description": "CustomMaterial に Material trait を実装する",
+      "status": "done",
+      "depends_on": ["TASK-002"],
+      "estimated_complexity": 2,
+      "completed_at": "2026-03-11T05:31:31Z"
+    },
+    {
+      "task_id": "TASK-004",
+      "title": "Vertex Shader の実装",
+      "description": "頂点シェーダーを WGSL で実装する",
+      "status": "done",
+      "depends_on": ["TASK-001"],
+      "estimated_complexity": 3,
+      "completed_at": "2026-03-11T14:37:00Z"
+    },
+    {
+      "task_id": "TASK-005",
+      "title": "Fragment Shader の実装",
+      "description": "フラグメントシェーダーを WGSL で実装する",
+      "status": "done",
+      "depends_on": ["TASK-004"],
+      "estimated_complexity": 3,
+      "completed_at": "2026-03-11T14:41:00Z"
+    },
+    {
+      "task_id": "TASK-006",
+      "title": "WASM ビルド設定",
+      "description": "Bevy アプリケーションを WASM ターゲットでビルド",
+      "status": "done",
+      "depends_on": ["TASK-003"],
+      "estimated_complexity": 2,
+      "completed_at": "2026-03-11T14:37:30Z"
+    },
+    {
+      "task_id": "TASK-007",
+      "title": "wasm-bindgen 出力の生成",
+      "description": "wasm-bindgen を使用して Web 出力を生成",
+      "status": "done",
+      "depends_on": ["TASK-006"],
+      "estimated_complexity": 1,
+      "completed_at": "2026-03-11T14:45:00Z",
+      "retry_count": 0,
+      "last_error": null
+    },
+    {
+      "task_id": "TASK-008",
+      "title": "HTML アプリケーションの作成",
+      "description": "生成された WASM を読み込む HTML アプリケーションを作成",
+      "status": "done",
+      "depends_on": ["TASK-007"],
+      "estimated_complexity": 3,
+      "completed_at": "2026-03-11T14:38:00Z"
+    },
+    {
+      "task_id": "TASK-009",
+      "title": "エラーハンドリングの実装",
+      "description": "異常系のエラーハンドリングを実装",
+      "status": "done",
+      "depends_on": ["TASK-008"],
+      "estimated_complexity": 2,
+      "completed_at": "2026-03-11T15:00:00Z"
+    }
+  ],
+  "summary": {
+    "total_tasks": 9,
+    "pending_tasks": 3,
+    "completed_tasks": 6,
+    "blocked_tasks": 0,
+    "total_complexity": 19
+  }
+}
